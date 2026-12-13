@@ -14,6 +14,22 @@
 | **Decisão (revisão 2026)** | Arquivar e recriar como *Data Engineering Handbook* em MkDocs. |
 <!-- ficha-fase0:fim -->
 
+<!-- estrutura:inicio -->
+## Estrutura
+
+```text
+Engenharia-de-dados/
+├── README.md         # o guia de estudos
+└── doc/
+    ├── docker.md     # anotações de Docker
+    └── img/          # imagens do guia
+```
+
+## Como rodar
+
+Leitura do `README.md`.
+<!-- estrutura:fim -->
+
 ---
 
 A engenharia de dados é um campo da ciência da computação e engenharia que se concentra na concepção e construção de sistemas e infraestruturas para coletar, armazenar, processar e analisar dados em grande escala. Enquanto a análise de dados se concentra em extrair insights dos dados, a engenharia de dados se concentra em tornar os dados acessíveis, confiáveis e utilizáveis. Eis algumas áreas-chave da engenharia de dados:
@@ -93,7 +109,7 @@ Os engenheiros de dados frequentemente trabalham em conjunto com cientistas de d
 
 ## Ciclo de Vida dos Projetos de Engenharia de Dados
 
-![Alt text](Images/Readme/Ciclo%20de%20vida.png)
+![Alt text](doc/img/Readme/Ciclo%20de%20vida.png)
 
 - **Fonte de Dados**
   - Utilização de conectores específicos, adaptados para cada fonte de dados, garantindo a integridade e fidelidade na coleta.
@@ -118,7 +134,7 @@ Os engenheiros de dados frequentemente trabalham em conjunto com cientistas de d
   - Construção de dashboards interativos.
   - Criação de produtos baseados em dados, alavancados por Machine Learning e Inteligência Artificial.
 
-![Alt text](<Images/Readme/Hierarquia das nessecesidades.png>)
+![Alt text](<doc/img/Readme/Hierarquia das nessecesidades.png>)
 
 ### Observações
 
@@ -281,19 +297,19 @@ Antes de nos aprofundarmos em sistemas distribuídos, é fundamental entender o 
     - Software para processamento distribuído
       - EXT4 (como sistema de armazenamento local)
 
-> ![Imagem representativa do sistema distribuído](Images/Readme/Sistema%20distribuido.png)
+> ![Imagem representativa do sistema distribuído](doc/img/Readme/Sistema%20distribuido.png)
 
-> ![Imagem sobre sistemas de arquivos locais](Images/Readme/SIstemasArq.png)
+> ![Imagem sobre sistemas de arquivos locais](doc/img/Readme/SIstemasArq.png)
 
-> ![Imagem sobre sistemas de arquivos distribuídos](Images/Readme/SIstemArqusss.png)
+> ![Imagem sobre sistemas de arquivos distribuídos](doc/img/Readme/SIstemArqusss.png)
 
 ### Sistemas de Processamento Distribuído
 
 - **Sistemas Tradicionais**:
-  > ![Visualizar](Images/Readme/SistemaPro.png)
+  > ![Visualizar](doc/img/Readme/SistemaPro.png)
 
 - **Sistemas em Cloud e Atuais**:
-  > ![Visualizar](Images/Readme/CloudProcess.png)
+  > ![Visualizar](doc/img/Readme/CloudProcess.png)
 
 ### Vantagens dos Sistemas Distribuídos
 
@@ -318,7 +334,7 @@ Antes de nos aprofundarmos em sistemas distribuídos, é fundamental entender o 
 - **Custo Elevado**: A instalação e manutenção exigem investimento em equipamentos robustos e especialistas qualificados.
 
 **Ilustração de um Cluster**:
-> ![Visualizar Cluster](Images/Readme/cluster-overview.png)
+> ![Visualizar Cluster](doc/img/Readme/cluster-overview.png)
 
 ---
 
@@ -366,11 +382,11 @@ Ao buscar soluções de armazenamento e tratamento de dados, é essencial entend
 
 - **Data Hub**:
   - **Definição**: Uma solução que integra vários conceitos e métodos de armazenamento, otimizando práticas e reutilizando infraestruturas existentes.
-    - ![Alt text](Images/Readme/Datahub.png)
+    - ![Alt text](doc/img/Readme/Datahub.png)
 
 - **Data Mesh**:
   - **Definição**: Uma abordagem que considera a infraestrutura de dados como plataforma. Por exemplo, Databricks, que opera como um data lakehouse em um ambiente SaaS.
-    - ![Alt text](Images/Readme/DataMesh.png)
+    - ![Alt text](doc/img/Readme/DataMesh.png)
 
 Ao escolher uma solução, é essencial alinhar os conceitos à estratégia de negócios, otimizando os investimentos e garantindo a eficiência no tratamento dos dados.
 
@@ -420,7 +436,7 @@ A modelagem de dados é fundamental para a organização e otimização do armaz
 - É crucial na modelagem de dados pois influencia o armazenamento, recuperação e análise.
 - Uma granularidade bem definida é a chave para balancear precisão analítica com eficiência de armazenamento e processamento. Por exemplo, em um DW, é necessário analisar vendas por dia ou por hora? A resposta determinará a granularidade adequada.
 
-![Alt text](Images/Readme/Modelagem%20de%20dados.png)
+![Alt text](doc/img/Readme/Modelagem%20de%20dados.png)
 
 ## Qualidade de Dados, Rastreabilidade de Dados e Observabilidade de Dados
 
@@ -448,13 +464,13 @@ A modelagem de dados é fundamental para a organização e otimização do armaz
 ### Observabilidade de Dados (Data Observability)
 
 - A observabilidade é o olhar atento sobre o comportamento dos dados dentro dos sistemas, atuando como uma ferramenta de monitoramento em tempo real.
-  ![Alt text](Images/Readme/Observ.png)
+  ![Alt text](doc/img/Readme/Observ.png)
   
 - É crucial entender o estado e comportamento dos dados no sistema, pois isso permite antecipar problemas, realizar diagnósticos e implementar correções de maneira eficaz.
 - Uma estratégia efetiva para alcançar isso é a gestão de metadados, que proporciona uma visão completa do estado dos dados.
 
 **Os 5 Pilares da Observabilidade de Dados**:
-![Alt text](Images/Readme/PilarObserv.png)
+![Alt text](doc/img/Readme/PilarObserv.png)
 
 Estes três conceitos - qualidade, rastreabilidade e observabilidade - são essenciais para assegurar que os dados sejam não apenas confiáveis, mas também transparentes, monitoráveis e otimizados para aplicações de negócios.
 
