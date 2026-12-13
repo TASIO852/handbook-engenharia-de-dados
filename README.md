@@ -1,34 +1,43 @@
-# Engenharia de dados 🤖⚙️
+# Handbook de engenharia de dados
 
 <!-- ficha-fase0:inicio -->
 ## Ficha do projeto
 
 | | |
 | --- | --- |
-| **O que é** | Guia de estudos de engenharia de dados: pipelines, Docker, bancos, streaming e governança. |
+| **O que é** | Guia de estudos de engenharia de dados: pipelines, Docker, bancos, streaming e governança, com um capítulo de big data, arquiteturas e machine learning. |
 | **Tipo** | Anotações de estudo |
 | **Tecnologias** | Markdown, Docker |
 | **Período** | 12/2022 a 10/2023 |
 | **Como rodar** | Leitura do `README.md`. |
 | **Segurança** | Os PDFs de curso em `Src/` ficam só na cópia local e não são publicados. |
-| **Decisão (revisão 2026)** | Arquivar e recriar como *Data Engineering Handbook* em MkDocs. |
+| **Decisão (revisão 2026)** | Unificado em dez/2026 com o Big-data. Próximo passo: publicar como site em MkDocs, revisado para 2026. |
 <!-- ficha-fase0:fim -->
 
 <!-- estrutura:inicio -->
+## Capítulos
+
+| Capítulo | Conteúdo |
+| --- | --- |
+| Este README | Guia principal: pipelines, Docker, bancos de dados, streaming e governança |
+| [`doc/docker.md`](doc/docker.md) | Anotações de Docker |
+| [`capitulos/big-data`](capitulos/big-data/README.md) | Big data, arquiteturas de dados, DevOps e machine learning (veio do antigo repositório Big-data) |
+
 ## Estrutura
 
 ```text
-Engenharia-de-dados/
-├── README.md         # o guia de estudos
-└── doc/
-    ├── docker.md     # anotações de Docker
-    └── img/          # imagens do guia
+handbook-engenharia-de-dados/
+├── README.md             # guia principal
+├── doc/
+│   ├── docker.md
+│   └── img/              # imagens do guia
+├── capitulos/
+│   └── big-data/         # README do capítulo e doc/img/ com as imagens
+├── .claude/
+└── README.md
 ```
-
-## Como rodar
-
-Leitura do `README.md`.
 <!-- estrutura:fim -->
+
 
 ---
 
