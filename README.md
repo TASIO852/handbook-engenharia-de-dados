@@ -22,6 +22,15 @@
 | Este README | Guia principal: pipelines, Docker, bancos de dados, streaming e governança |
 | [`doc/docker.md`](doc/docker.md) | Anotações de Docker |
 | [`capitulos/big-data`](capitulos/big-data/README.md) | Big data, arquiteturas de dados, DevOps e machine learning (veio do antigo repositório Big-data) |
+| [`capitulos/governanca-e-nomenclatura.md`](capitulos/governanca-e-nomenclatura.md) | Governança: camadas do data lake, nomenclatura de tabelas, colunas e recursos, padrões de ingestão |
+| [`capitulos/cdc.md`](capitulos/cdc.md) | CDC: carregar só o que mudou, com MERGE e cuidados com deleção |
+| [`capitulos/rfc-e-adr.md`](capitulos/rfc-e-adr.md) | RFC e ADR: modelo para decidir arquitetura por escrito |
+| [`capitulos/code-review-de-dados.md`](capitulos/code-review-de-dados.md) | Checklist de code review para pipelines e tabelas |
+| [`capitulos/analise-de-impacto.md`](capitulos/analise-de-impacto.md) | Análise de impacto: tipos de mudança e fluxo antes de alterar dados |
+| [`capitulos/estimativa-e-priorizacao.md`](capitulos/estimativa-e-priorizacao.md) | Planning poker, checklist de complexidade de card e priorização do backlog |
+| [`capitulos/produtos-de-dados.md`](capitulos/produtos-de-dados.md) | Produtos de dados e plataforma orientada a produto |
+| [`capitulos/ux-de-dashboards.md`](capitulos/ux-de-dashboards.md) | UX de dashboards: layout, filtros, cores, mobile e QA |
+| [`capitulos/certificacoes.md`](capitulos/certificacoes.md) | Trilha de certificações para dados |
 
 ## Estrutura
 
@@ -32,7 +41,8 @@ handbook-engenharia-de-dados/
 │   ├── docker.md
 │   └── img/              # imagens do guia
 ├── capitulos/
-│   └── big-data/         # README do capítulo e doc/img/ com as imagens
+│   ├── big-data/         # README do capítulo e doc/img/ com as imagens
+│   └── *.md              # capítulos de governança, CDC, RFC, code review, impacto, estimativa, produtos de dados, UX e certificações
 ├── .claude/
 └── README.md
 ```
