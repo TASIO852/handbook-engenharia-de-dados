@@ -26,6 +26,7 @@
 | [`capitulos/cdc.md`](capitulos/cdc.md) | CDC: carregar só o que mudou, com MERGE e cuidados com deleção |
 | [`capitulos/rfc-e-adr.md`](capitulos/rfc-e-adr.md) | RFC e ADR: modelo para decidir arquitetura por escrito |
 | [`capitulos/code-review-de-dados.md`](capitulos/code-review-de-dados.md) | Checklist de code review para pipelines e tabelas |
+| [`capitulos/fluxo-de-entrega-e-sustentacao.md`](capitulos/fluxo-de-entrega-e-sustentacao.md) | Do card à produção: ambientes, repositórios por artefato, regras de PR, evidências, plantão e onboarding com buddy |
 | [`capitulos/analise-de-impacto.md`](capitulos/analise-de-impacto.md) | Análise de impacto: tipos de mudança e fluxo antes de alterar dados |
 | [`capitulos/estimativa-e-priorizacao.md`](capitulos/estimativa-e-priorizacao.md) | Planning poker, checklist de complexidade de card e priorização do backlog |
 | [`capitulos/produtos-de-dados.md`](capitulos/produtos-de-dados.md) | Produtos de dados e plataforma orientada a produto |
@@ -42,7 +43,7 @@ handbook-engenharia-de-dados/
 │   └── img/              # imagens do guia
 ├── capitulos/
 │   ├── big-data/         # README do capítulo e doc/img/ com as imagens
-│   └── *.md              # capítulos de governança, CDC, RFC, code review, impacto, estimativa, produtos de dados, UX e certificações
+│   └── *.md              # capítulos de governança, CDC, RFC, code review, fluxo de entrega, impacto, estimativa, produtos de dados, UX e certificações
 ├── .claude/
 └── README.md
 ```
